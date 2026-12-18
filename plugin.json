@@ -1,0 +1,17 @@
+{
+  "name": "str-agency-consulting-profitability",
+  "displayName": "Agency Utilization, Retainer Margin, and Project Profitability Tracking (Theo dõi hiệu suất sử dụng nhân sự, biên lợi nhuận Retainer và dự án Agency)",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/str-agency-consulting-profitability",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Agency Utilization, Retainer Margin, and Project Profitability Tracking | Theo dõi hiệu suất sử dụng nhân sự, biên lợi nhuận Retainer và dự án Agency - Giám sát tỷ lệ giờ tính phí",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Apply str-agency-consulting-profitability (Theo dõi hiệu suất sử dụng nhân sự, biên lợi nhuận Retainer và dự án Agency) to my current task",
+    "Validate inputs and checklist for str-agency-consulting-profitability"
+  ]
+}
